@@ -38,7 +38,7 @@ export default function WhyReserve() {
     <section id="why-reserve" className="section section--forest">
       <div className="container">
         <div className="why-header">
-          <span className="why-eyebrow">Why Premium Property Reserve?</span>
+          <span className="why-eyebrow">Why Saluja Realty Group?</span>
           <h2 className="why-heading">A Lifestyle Without Compromise</h2>
         </div>
 

@@ -30,8 +30,8 @@ export default function ThankYouPage({ submission, onBackHome }) {
             onClick={onBackHome}
             aria-label={brand.projectName}
           >
-            <span className="brand-mark__name">Premium</span>
-            <span className="brand-mark__sub">Property Reserve</span>
+            <span className="brand-mark__name">Saluja</span>
+            <span className="brand-mark__sub">Realty Group</span>
           </button>
 
           <button type="button" className="btn btn--outline-light btn--sm" onClick={onBackHome}>

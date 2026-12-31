@@ -19,7 +19,7 @@ export default function Hero({ onOpenEnquiry, onLeadSuccess }) {
       ref={heroRef}
       id="top"
       className="hero"
-      aria-label="Premium Property Reserve introduction"
+      aria-label="Saluja Realty Group introduction"
     >
       <div className="hero__media">
         <motion.img

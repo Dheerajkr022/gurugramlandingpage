@@ -1,5 +1,5 @@
 /**
- * Central content configuration for Premium Property Reserve.
+ * Central content configuration for Saluja Realty Group.
  *
  * All unconfirmed figures, RERA details, contact details, area definitions,
  * and connectivity metrics are flagged clearly here so the project team can
@@ -8,12 +8,12 @@
 
 export const projectContent = {
   brand: {
-    wordmark: 'Premium Property',
-    projectName: 'Premium Property Reserve',
+    wordmark: 'Saluja',
+    projectName: 'Saluja Realty Group',
     location: 'Sector 88A, Gurugram',
     locationVerificationNote:
       'Exact project address and map pin to be verified with the developer before launch.',
-    developerName: 'Experion Developers',
+    developerName: 'Saluja Realty Group',
     reraNumber: 'RC/REP/HARERA/GGM/1104/836/2026/76',
     reraPortalUrl: 'https://www.haryanarera.gov.in',
     contactPhone: '', // Add verified sales contact number
@@ -33,7 +33,7 @@ export const projectContent = {
 
   hero: {
     eyebrow: 'A residential address in Gurugram',
-    title: 'Premium Property Reserve',
+    title: 'Saluja Realty Group',
     location: 'Sector 88A, Gurugram',
     description:
       'Thoughtfully planned 3 BHK, 3 BHK + U, and 4 BHK + U residences framed by landscaped greens and private amenities.',
@@ -54,7 +54,7 @@ export const projectContent = {
     eyebrow: 'Project Overview',
     title: 'Calm architecture framed by generous landscape',
     description:
-      'Premium Property Reserve is positioned as a premium residential enclave in Sector 88A, Gurugram. Designed for families seeking space, quiet everyday comfort, and well-proportioned interiors, the development brings together residential towers, landscaped outdoor spaces, and curated leisure amenities.',
+      'Saluja Realty Group presents a premium residential enclave in Sector 88A, Gurugram. Designed for families seeking space, quiet everyday comfort, and well-proportioned interiors, the development brings together residential towers, landscaped outdoor spaces, and curated leisure amenities.',
     secondaryText:
       'Register your interest to receive the official project brochure, verified area specifications, and current availability directly from the project team.',
     ctaLabel: 'Download Project Brochure',
@@ -301,7 +301,7 @@ export const projectContent = {
       'A residential development in Sector 88A, Gurugram offering 3 BHK, 3 BHK + U, and 4 BHK + U residences. All enquiries are handled by the authorised project sales team.',
     disclaimer:
       'Disclaimer: Information displayed on this landing page is indicative and subject to verification and change without prior notice. Visuals shown are illustrative representations and may not reflect actual project renders, views, finishes, or amenities. Prices, areas, floor plans, tower counts, location pins, and regulatory approvals (including RERA registration details) must be confirmed directly against official developer documents before making any purchase decision.',
-    copyright: 'Premium Property Reserve · All rights reserved.',
+    copyright: 'Saluja Realty Group · All rights reserved.',
   },
 };
 

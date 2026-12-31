@@ -47,8 +47,8 @@ export default function Header({ onOpenEnquiry }) {
       <header className={`site-header ${scrolled || menuOpen ? 'site-header--scrolled' : ''}`}>
         <div className="container header-inner">
           <a href="#top" className="brand-mark" aria-label={projectContent.brand.projectName}>
-            <span className="brand-mark__name">Premium</span>
-            <span className="brand-mark__sub">Property Reserve</span>
+            <span className="brand-mark__name">Saluja</span>
+            <span className="brand-mark__sub">Realty Group</span>
           </a>
 
           <nav className="desktop-nav" aria-label="Primary navigation">
