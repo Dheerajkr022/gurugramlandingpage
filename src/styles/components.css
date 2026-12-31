@@ -602,6 +602,20 @@
   margin-bottom: 1.65rem;
 }
 
+.overview__text--mobile {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .overview__text--desktop {
+    display: none;
+  }
+
+  .overview__text--mobile {
+    display: block;
+  }
+}
+
 .overview__stats {
   width: 100%;
   display: grid;
@@ -852,6 +866,7 @@
 }
 
 .plan-card {
+  width: 100%;
   background: var(--color-white);
   border: 1px solid rgba(218, 210, 195, 0.8);
   border-radius: var(--radius-lg);
@@ -982,6 +997,19 @@
   color: var(--color-charcoal-muted);
 }
 
+.plans-mobile-slider {
+  display: none;
+}
+
+@keyframes plansMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
 @media (max-width: 960px) {
   .plans-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -990,7 +1018,41 @@
 
 @media (max-width: 640px) {
   .plans-grid {
-    grid-template-columns: 1fr;
+    display: none;
+  }
+
+  .plans-mobile-slider {
+    display: block;
+    overflow: hidden;
+    margin-inline: calc(var(--container-pad) * -1);
+    padding-block: 4px 10px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  }
+
+  .plans-mobile-track {
+    display: flex;
+    width: max-content;
+    gap: 1rem;
+    padding-inline: 1rem;
+    animation: plansMarquee 36s linear infinite;
+    will-change: transform;
+  }
+
+  .plans-mobile-slider:hover .plans-mobile-track,
+  .plans-mobile-slider:active .plans-mobile-track,
+  .plans-mobile-slider:focus-within .plans-mobile-track {
+    animation-play-state: paused;
+  }
+
+  .plans-mobile-slide {
+    width: min(82vw, 310px);
+    flex-shrink: 0;
+    display: flex;
+  }
+
+  .plans-mobile-slide .plan-card {
+    width: 100%;
   }
 }
 
@@ -1138,7 +1200,37 @@
 
 @media (max-width: 600px) {
   .amenities-editorial__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1rem;
+  }
+
+  .amenity-ed-card {
+    padding-block: 1.15rem 1.25rem;
+  }
+
+  .amenity-ed-card__top {
+    margin-bottom: 0.65rem;
+  }
+
+  .amenity-ed-card__icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .amenity-ed-card__icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .amenity-ed-card__title {
+    font-size: 0.9rem;
+    line-height: 1.25;
+    margin-bottom: 0.25rem;
+  }
+
+  .amenity-ed-card__desc {
+    font-size: 0.75rem;
+    line-height: 1.42;
   }
 }
 
@@ -1477,6 +1569,10 @@
   font-weight: 500;
 }
 
+.bento-mobile-slider {
+  display: none;
+}
+
 @media (max-width: 900px) {
   .bento-gallery {
     grid-template-columns: 1fr;
@@ -1490,6 +1586,43 @@
   .bento-center {
     grid-template-rows: auto;
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .bento-gallery {
+    display: none;
+  }
+
+  .bento-mobile-slider {
+    display: block;
+    overflow: hidden;
+    margin-inline: calc(var(--container-pad) * -1);
+    padding-block: 4px 6px;
+    mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  }
+
+  .bento-mobile-track {
+    display: flex;
+    width: max-content;
+    gap: 0.9rem;
+    padding-inline: 1rem;
+    animation: plansMarquee 40s linear infinite;
+    will-change: transform;
+  }
+
+  .bento-mobile-slider:hover .bento-mobile-track,
+  .bento-mobile-slider:active .bento-mobile-track,
+  .bento-mobile-slider:focus-within .bento-mobile-track {
+    animation-play-state: paused;
+  }
+
+  .bento-mobile-slide {
+    width: min(82vw, 320px);
+    flex-shrink: 0;
+    aspect-ratio: 16 / 10;
+    min-height: 0;
   }
 }
 
@@ -1611,7 +1744,33 @@
 
 @media (max-width: 520px) {
   .connectivity-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .connectivity-card {
+    padding: 0.8rem 0.75rem;
+  }
+
+  .connectivity-card__top {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .connectivity-card__icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .connectivity-card__badge {
+    font-size: 0.68rem;
+    padding: 0.18rem 0.5rem;
+  }
+
+  .connectivity-card__place {
+    font-size: 0.8rem;
+    line-height: 1.25;
   }
 }
 

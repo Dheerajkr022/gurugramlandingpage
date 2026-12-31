@@ -169,7 +169,11 @@ export default function ProjectOverview({ onOpenEnquiry }) {
         >
           <span className="eyebrow">The Vision</span>
           <h2 className="section-heading">{overview.title}</h2>
-          <p className="overview__text">{overview.description}</p>
+          <p className="overview__text overview__text--desktop">{overview.description}</p>
+          <p className="overview__text overview__text--mobile">
+            A calm residential enclave in Sector 88A, Gurugram featuring thoughtfully planned
+            homes, landscaped greens, and curated amenities.
+          </p>
 
           <div className="overview__stats">
             {overview.stats.map((stat, idx) => {

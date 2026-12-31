@@ -33,6 +33,8 @@ const bentoItems = [
 ];
 
 export default function Gallery({ onOpenLightbox }) {
+  const marqueeItems = [...bentoItems, ...bentoItems];
+
   return (
     <section id="gallery" className="section section--sand">
       <div className="container">
@@ -47,6 +49,7 @@ export default function Gallery({ onOpenLightbox }) {
           </p>
         </div>
 
+        {/* Desktop & Tablet bento mosaic */}
         <motion.div
           className="bento-gallery"
           initial={{ opacity: 0, y: 16 }}
@@ -91,6 +94,25 @@ export default function Gallery({ onOpenLightbox }) {
             <span className="bento-item__caption">{bentoItems[3].title}</span>
           </button>
         </motion.div>
+
+        {/* Mobile continuous horizontal slider */}
+        <div className="bento-mobile-slider" aria-label="Architecture gallery slider">
+          <div className="bento-mobile-track">
+            {marqueeItems.map((item, idx) => (
+              <button
+                key={`${item.id}-${idx}`}
+                type="button"
+                className="bento-item bento-mobile-slide"
+                onClick={() => onOpenLightbox(bentoItems, idx % bentoItems.length, 'architecture_gallery')}
+                aria-hidden={idx >= bentoItems.length}
+                tabIndex={idx >= bentoItems.length ? -1 : 0}
+              >
+                <img src={item.image} alt={item.alt} className="bento-item__img" loading="lazy" />
+                <span className="bento-item__caption">{item.title}</span>
+              </button>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );
